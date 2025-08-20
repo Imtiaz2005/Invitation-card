@@ -1,0 +1,106 @@
+/* style.css */
+
+body {
+ font-family: Arial, sans-serif;
+ background-color: #faeeee;
+ margin: 0;
+ padding: 0;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ min-height: 100vh;
+}
+
+.invitation {
+ background-color: #fff;
+ width: 80%;
+ max-width: 600px;
+ margin: 20px;
+ padding: 30px;
+ border-radius: 10px;
+ border:1.5px solid rgb(236, 118, 105);
+ box-shadow: 0 0 10px rgba(245, 4, 4, 0.1);
+ text-align: center;
+}
+
+header h1 {
+ color: #553939;
+ font-size: 2.5em;
+ margin-bottom: 5px;
+}
+
+header .subtitle {
+ font-style: italic;
+ color: #777;
+ margin-bottom: 10px;
+}
+
+header h2 {
+ color: #553939;
+ font-size: 2em;
+ margin-bottom: 20px;
+}
+
+.details p {
+ margin: 5px 0;
+ color: #333;
+}
+
+.schedule {margin: 2px 163px;
+ text-align: left;
+ margin-top: 20px;
+}
+
+.schedule h3 {
+ color: #553939;
+ margin-bottom: 10px;
+ text-align: center;
+}
+
+.schedule ol {
+ padding-left: 30px;
+}
+
+.schedule li {
+ margin-bottom: 8px;
+ color: #333;
+}
+
+.menu {
+ margin-top: 30px;
+ text-align: left;
+}
+
+.menu h3 {
+ color: #553939;
+ margin-bottom: 10px;
+ text-align: center;
+}
+
+.menu-section {
+ margin-bottom: 20px;
+}
+
+.menu-section h4 {
+ color: #553939;
+ margin-bottom: 5px;
+}
+
+.menu-section ul {
+ list-style: none;
+ padding-left: 20px;
+}
+
+.menu-section li {
+ margin-bottom: 5px;
+ color: #333;
+}
+
+footer {
+ margin-top: 30px;
+ color: #777;
+}
+.ulll{
+    width: 45vw;
+    margin: 0px 158px;
+}
